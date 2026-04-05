@@ -1,0 +1,11 @@
+.DS_Store
+dist/
+build/
+coverage/
+node_modules/
+.venv/
+venv/
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
